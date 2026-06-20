@@ -1,7 +1,6 @@
 # Merodress
 
 ## 📌 Description
-## 📌 Description
 Merodress est un site web complet qui simule une plateforme de vente e-commerce de vêtements.
 Le projet reproduit une boutique en ligne fonctionnelle avec une interface utilisateur moderne, une navigation entre les produits et une structure backend en PHP pour gérer les différentes parties du site.
 Il s’agit d’un projet personnel développé dans le but de pratiquer le développement web full-stack (frontend + backend).
