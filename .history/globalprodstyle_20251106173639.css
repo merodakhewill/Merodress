@@ -1,0 +1,38 @@
+.contA {
+    display: grid;
+    grid-template-columns: 200px auto;
+    height: 100vh;          
+    width: 100vw;
+}
+.contA1 {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    background: linear-gradient(to right, rgba(6, 79, 225, 0.5) ,rgba(78, 179, 233, 0.8));
+    max-height: none;
+}
+.contA2 {
+    grid-column-start: 2;
+    grid-column-end: 3;
+    background-color: rgb(250, 247, 179);
+    max-height: none;
+}
+.Kidd {
+    color: rgba(40, 185, 234, 0.844);
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    margin-left: 17px;
+    border-radius: 10px;
+    margin-right: 20px;
+   padding: 10px;
+   background-color: white;
+}
+.verti{
+    position: absolute;
+    width: 5px;
+    height: 30px;
+    background-color: rgba(40, 185, 234, 0.844);
+    border: none;
+    border-radius: 20px 0px 0px 20px;
+    margin-top: 20px;
+    margin-left: 20px;
+}

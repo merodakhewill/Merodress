@@ -1,0 +1,30 @@
+    let isScrolling;
+       window.addEventListener("scroll",() => {
+         document.querySelectorAll(".fade-on-scroll").forEach(el => {
+          el.classList.add("hidden");
+         });
+         clearTimeout(isScrolling);
+         isScrolling = setTimeout(() => {
+          document.querySelectorAll(".fade-on-scroll").forEach(el => {
+          el.classList.remove("hidden");
+         });
+         },300);
+       });
+       const holdit = document.querySelector('.holdit');
+       holdit.addEventListener('mouseover',() => {
+          holdit.src = 'Copilot_20251020_223047.png';
+          holdit.style.transform = 'scale(1.1)';
+       });
+       holdit.addEventListener('mouseout',() => {
+          holdit.src = 'Copilot_20251020_223401.png';
+          holdit.style.transform = 'scale(1)';
+       });
+        const heart = document.querySelector('.heart');
+       heart.addEventListener('mouseover',() => {
+          heart.src = 'ChatGPT Image 22 oct. 2025, 21_36_44.png';
+          heart.style.transform = 'scale(1.1)';
+       });
+       heart.addEventListener('mouseout',() => {
+          heart.src = 'Cœur blanc sur fond transparent.png';
+          heart.style.transform = 'scale(1)';
+       });

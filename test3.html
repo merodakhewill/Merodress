@@ -1,0 +1,36 @@
+<html>
+<body style="background: linear-gradient(to top, rgba(6, 79, 225, 0.476), rgba(78, 179, 233, 0.746))">
+ <style>
+  .container {
+   display: grid;
+   grid-template-columns: 200px 200px 270px 270px 270px;
+   gap: 10px;
+  }
+  .container > div { 
+     box-shadow: 2px 3px rgb(0,100,100);
+     background-color: rgb(225,225,225);
+     height: 500px;
+     border-radius: 20px;
+  } 
+  .item1 {
+   grid-column-start:3;
+   grid-column-end:4;
+  }
+  .item2 {
+   grid-column-start:4;
+   grid-column-end:5;
+  }
+  .item3 {
+   grid-column-start:5;
+   grid-column-end:6;
+  }
+ </style>
+ <div class="container">
+ <h1 style="font-size: 55px; margin: 8px; color: white; font-family:arial">Boutique Merodress</h1>
+ <div class="item1"><center>First article</center></div>
+ <div class="item2"><center>Second article</center></div>
+ <div class="item3"><center>Third article</center></div>
+ </div>
+ <p style="position:relative; top:-350px; left:14px">Choose your articles </p>
+</body>
+</html>
